@@ -1,0 +1,80 @@
+﻿ID,Parameter,Code name,Value,Unit,Status,Source,Plausible range,Note
+A01,Agent count,N,10000,households,Modelling choice,n/a,"5,000-10,000",
+A02,"Farm households, share of all households",share_farm,0.54,share,Verified via secondary report,NSS Report 587 (SAS 2019): 93.09 of 172.44 million rural households,0.50-0.58,Population is rural. No urban households.
+A02b,"Market intermediaries, share of households",share_trader,0.015,share,Modelling choice,None found,0.005-0.03,
+A02c,"Agro-processing and retail enterprises, share",share_proc,0.003,share,Modelling choice,None found,0.001-0.01,
+A03,"Farm size-class shares (<2, 2-10, >=10 ha)",farm_shares,0.861 / 0.134 / 0.006,shares,Verified via secondary report,Agriculture Census 2015-16,fixed,Table reference owed.
+A05,Mean land by class,land_mean,0.59 / 3.56 / 17.2,ha,Verified via secondary report,"Agriculture Census 2015-16, derived from area and holding shares x 1.08 ha",fixed,Derived.
+E02a,Agro-climatic regions,regions,20,count,Modelling choice,n/a,10-36,
+G08a,Insurance units per region,iu_per_region,10,count,Modelling choice,PMFBY is area-yield based (Lok Sabha reply AU3866),5-50,
+E04,Share of farms irrigated,irrigated_share,0.5,share,Modelling choice,Not verified,0.3-0.7,In sensitivity analysis.
+H08a,Persons per household,hh_size,4.5,persons,Modelling choice,Not verified,4.0-5.0,In sensitivity analysis.
+B01,Paddy yield,yield0,4.35,t/ha per crop,Verified at publisher + Modelling choice,RBI Handbook of Statistics on Indian States (DES): rice 2.9 t/ha; milling ratio 0.667 is a modelling choice,3.8-4.8,
+B06,Cropping intensity,crop_intensity,1.4,crops/yr,Modelling choice,Not verified,1.2-1.6,In sensitivity analysis.
+B05,"Yield growth, real",yield_growth,0.01,per year,Modelling choice,RBI Handbook: rice yield rose about 2% a year over the last decade,0-0.02,In sensitivity analysis.
+B04,Idiosyncratic yield noise,yield_sd,0.15,log sd,Modelling choice,None found,0.10-0.25,
+B07,Reference wholesale price,P0,24.41,Rs k/tonne,Verified via secondary report,"CCEA 13 May 2026: paddy (common) MSP KMS 2026-27 Rs 2,441/quintal",fixed,
+B16,Paid-out cost share of output value,cost_share,0.4,share,Calibrated,"Target: SAS 2018-19 crop income Rs 3,798/month, deflated (Rs 64.3k/yr)",0.35-0.50,
+C10a,Price elasticity of food demand,demand_elast,0.5,abs.,Modelling choice,Not verified,0.3-0.8,In sensitivity analysis.
+C10b,Income elasticity of food demand,income_elast_food,0.4,,Modelling choice,Not verified,0.2-0.6,
+B21,Farm household income (composition base),farm_hh_income,196.891,Rs k/yr,Verified via secondary report,"NABARD NAFIS 2021-22: Rs 13,661/month, deflated",fixed,
+C01,Non-farm household income (base),nonfarm_hh_income,164.852,Rs k/yr,Verified via secondary report,"NABARD NAFIS 2021-22: Rs 11,438/month, deflated",fixed,
+B20a,Wage share of farm household income,wage_share,0.398,share,Verified via secondary report,"NSS Report 587: Rs 4,063 of Rs 10,218",fixed,
+B20b,"Livestock, non-farm business and leasing share",other_share,0.231,share,Verified via secondary report,"NSS Report 587: Rs 2,357 of Rs 10,218",fixed,
+B20c,"Wage income by land class, relative",wage_by_class,1.08 / 0.6 / 0.3,ratio,Modelling choice,Size-class table of NSS Report 587 not opened,,
+C02a,Dispersion of non-farm income,nonfarm_sigma,0.5,log sd,Calibrated,"Target: HCES rural consumption Gini 0.237 (2023-24), 0.266 (2022-23)",0.40-0.65,In sensitivity analysis.
+C02b,Dispersion of farm wage income,wage_sigma,0.45,log sd,Calibrated,As C02a,0.35-0.60,
+B21k,Scaling of non-crop survey incomes to HCES consumption,kappa,1.55,factor,Calibrated,"Target: HCES 2023-24 rural MPCE Rs 4,122 x 12 x household size, deflated (Rs 237.7k)",1.3-1.8,Income surveys report less than the consumption survey. In sensitivity analysis.
+C08,Saving rate above the consumption floor,save_rate,0.11,share,Verified via secondary report,"NABARD NAFIS 2021-22: expenditure 11,262 / income 12,698",0.05-0.20,
+C09a,Food share of spending,food_share,0.47,share,Verified at publisher,MoSPI HCES 2023-24: rural 47.04%,0.40-0.50,
+C05,Real growth of top non-farm incomes,growth,0.03,per year,Modelling choice,None; scenario parameter,0.01-0.05,Slider. In sensitivity analysis.
+C03,Pass-through of growth to the lowest incomes (trickle-down),theta,0.5,0-1,Modelling choice,None; this is the hypothesis under test,0-1,Slider. In sensitivity analysis.
+B15,Mean number of buyers per farmer,buyers_mean,3.0,count,Modelling choice,None found. NSS Report 587 has sale-agency tables (not opened).,1-8,Slider.
+B11a,Trader margin with many buyers,margin_min,0.08,share of wholesale,Modelling choice,None found,0.05-0.12,
+B11b,Trader margin with one buyer,margin_max,0.38,share of wholesale,Modelling choice,v5 upper bound. Mitra et al. 2018 report large margins for West Bengal potato.,0.25-0.50,
+B13a,Share of farmers who know the wholesale price,info_share,0.3,share,Modelling choice,None found,0-1,Slider.
+B13b,Price pass-through to uninformed farmers,passthrough_uninformed,0.3,0-1,Modelling choice,Mitra et al. 2018 (REStat 100(1)): pass-through negligible; information raises it,0.0-0.5,
+H09,Retail markup over wholesale,retail_markup,0.6,ratio,Calibrated,"Target: farmer share of consumer rupee near 50%. RBI WPS 08/2024: 33-37% (tomato, onion, potato), about 70% (milk)",0.3-1.5,Slider.
+H15a,"Trader costs, share of gross margin",trader_cost_share,0.5,share,Modelling choice,None found,0.3-0.7,
+H15b,Processing and retail profit share of margin,proc_profit_share,0.15,share,Modelling choice,None found,0.05-0.30,
+D01,Farm households indebted at start,debt_incidence_farm,0.502,share,Verified via secondary report,NSS Report 587: 50.2%,fixed,
+D03a,"Mean outstanding loan, farm households",debt_mean_farm,104.53,Rs k,Verified via secondary report,"NSS Report 587: Rs 74,121, deflated",fixed,Taken as the mean over all agricultural households.
+D02,Non-farm rural households indebted,debt_incidence_nonfarm,0.282,share,Verified via secondary report,NSS Report 588 (AIDIS 2019): 28.2% of non-cultivator households,fixed,
+D03b,"Mean debt, non-farm rural households",debt_mean_nonfarm,57.02,Rs k,Verified via secondary report,"NSS Report 588: Rs 40,432, deflated",fixed,
+D04,Institutional share of debt by class,inst_share,0.62 / 0.8 / 0.9 / 0.6,shares,Calibrated,Target: 69.6% institutional (NSS Report 587),,
+D05a,"Real interest rate, institutional",r_inst,0.085,per year,Verified via secondary report + Modelling choice,AIDIS 2019: most institutional debt at 10-15% nominal; less 4% inflation,0.06-0.11,
+D05b,"Real interest rate, non-institutional",r_inf,0.185,per year,Verified via secondary report + Modelling choice,AIDIS 2019: most non-institutional debt at 20-25% nominal; less 4% inflation,0.16-0.30,
+D07a,Share of surplus income used for debt service,repay_rate,0.25,share,Calibrated,Target: indebtedness near the survey incidence in early years,0.15-0.40,
+D07b,"Annual probability of a new loan (farm, non-farm)",new_loan_prob,0.1 / 0.05,per year,Calibrated,As D07a,,
+D07c,New loan size relative to mean outstanding debt,new_loan_size,0.4,ratio,Modelling choice,None found,0.2-0.8,
+D07d,Share of an income shortfall that is borrowed,smooth_borrow,0.5,share,Modelling choice,None found,0.2-0.8,In sensitivity analysis.
+D07e,"Credit limit, multiple of usual income",credit_limit,1.0,x income,Modelling choice,None found,0.5-2.0,In sensitivity analysis.
+D08,Debt ceiling before write-off,debt_ceiling,5.0,x income,Modelling choice,None found,4-8,
+C09b,"Consumption floor, share of the $3.00 line",floor_ratio,0.6,share,Modelling choice,None found,0.4-0.8,In sensitivity analysis.
+F01,Exit threshold: debt over income,exit_debt_multiple,4.0,x income,Modelling choice,None found. Kept from v5.,2-6,Slider. In sensitivity analysis.
+F02,Exit threshold: consecutive years,exit_years,3,years,Modelling choice,None found. Kept from v5.,1-5,In sensitivity analysis.
+F03,Exit probability once qualifying,exit_prob,0.22,per year,Modelling choice,None found. Kept from v5.,0.10-0.40,In sensitivity analysis.
+F06,Sale value of land,land_value,1000.0,Rs k/ha,Modelling choice,Not verified,"500-2,000",In sensitivity analysis.
+E01,Probability of an all-India drought year,p_drought,0.18,per year,Verified at publisher,"Mujumdar et al. 2020, in Krishnan et al. (eds), ch. 6: 22 monsoon droughts since 1901",0.15-0.25,Scaled by the climate scenario.
+E02b,Share of regions hit in a drought year,p_region_in_drought,0.6,share,Modelling choice,None found,0.4-0.8,In sensitivity analysis.
+E02c,Local event probability per region,p_local,0.07,per year,Modelling choice,"None found. CEEW 2020 reports event counts, not probabilities.",0.03-0.15,
+E03a,"Severity mix: moderate, severe, extreme",sev_probs,0.6 / 0.3 / 0.1,shares,Modelling choice,None found,,
+E03b,Yield loss by severity,sev_loss,0.15 / 0.3 / 0.5,share,Modelling choice,None found,,Scaled by the climate scenario.
+E04b,Loss multiplier for irrigated farms in drought,irrigation_buffer,0.5,ratio,Modelling choice,None found,0.3-0.7,
+E03c,Local weather variation across insurance units,iu_sd,0.12,log sd,Calibrated,Target: 28.5% of insured applications paid a claim (PIB 29 Aug 2026),0.08-0.16,
+E06,Wage and livestock income loss per unit of crop loss,wage_loss_share,0.3,ratio,Modelling choice,None found,0.1-0.5,In sensitivity analysis.
+G01,PM-KISAN amount,pk_amount,6.0,Rs k/yr,Verified at publisher,PM-KISAN Operational Guidelines; PIB 20 Jun 2026,0-36,Slider. Held constant in real terms.
+G02,PM-KISAN coverage by class,pk_coverage,0.65 / 0.62 / 0.3,share,Verified at publisher + Modelling choice,PIB 20 Jun 2026: 9.44 crore beneficiaries; Agriculture Census: 14.6 crore holdings (0.64). Split by class is a modelling choice.,0.55-0.75,
+G03,Fertiliser subsidy per operated hectare,fert_rate,10.9,Rs k/ha/yr,Verified via secondary report,Union Budget 2026-27: Rs 1.71 lakh crore; operated area 157.14 m ha; derived,0-32.7,"Slider. Paid in proportion to land, as a lower input cost."
+G07,PMFBY enrolment,pmfby_enrol,0.27,share of farmers,Verified at publisher,PIB 11 Aug 2025: 4.19 crore farmers enrolled 2024-25; 14.6 crore holdings,0-1,Slider.
+G06a,PMFBY farmer premium cap,pmfby_farmer_rate,0.02,share of sum insured,Verified at publisher,"PIB 11 Aug 2025; Lok Sabha reply AU3866: 2% kharif, 1.5% rabi, 5% commercial",fixed,
+G06b,PMFBY indemnity level,pmfby_indemnity,0.9,share of average yield,Verified at publisher + Modelling choice,"Scheme guidelines: 70%, 80% or 90%. 90% used.",0.7-0.9,
+G06c,Insurer loading,pmfby_loading,0.15,share,Modelling choice,None found,0.1-0.3,
+G09a,Direct transfer to poor households,dbt_amount,6.0,Rs k/yr,Modelling choice,Hypothetical. No matching central scheme found.,0-36,Slider.
+G09b,"Targeting errors: exclusion, inclusion",dbt_exclusion,0.2 / 0.1,shares,Modelling choice,None found,0-0.4,In sensitivity analysis.
+H02,Deflator FY2018-19 to FY2025-26,,1.41,factor,Verified at publisher,"RBI Handbook of Statistics, CPI-Combined annual variation: 4.8, 6.2, 5.5, 6.7, 5.4, 4.6, 2.1%",fixed,
+H02b,Deflator FY2021-22 to FY2025-26,,1.201,factor,Verified at publisher,As H02,fixed,
+H08b,"Poverty line $3.00 (2021 PPP), per household",,118.4,Rs k/yr,Verified via secondary report,World Bank Poverty and Equity Brief 2025 via press: about Rs 60 a person a day in 2021; deflated; x household size,,
+H08c,"Poverty line $4.20 (2021 PPP), per household",,165.7,Rs k/yr,Verified via secondary report,As H08b,,
+H10,Random streams,,"4 (initial state, climate, yields, behaviour)",,Modelling choice,Common random numbers across policy scenarios,,
+H11,Seeds per scenario,,"30 (20 for mixes, 10 for sensitivity)",,Modelling choice,,,
