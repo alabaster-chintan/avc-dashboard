@@ -1,0 +1,88 @@
+1
+00:00:00,700 --> 00:00:05,332
+When you pay a hundred rupees for food, how much of it reaches the farmer who grew it?
+
+2
+00:00:05,782 --> 00:00:10,449
+And how much of what the farmer earns is left, once the moneylender has been paid?
+
+3
+00:00:12,033 --> 00:00:17,989
+In our simulation of India's rural economy, the farmer receives about forty eight rupees of every hundred.
+
+4
+00:00:18,439 --> 00:00:23,803
+Traders keep about fifteen. Processing, transport and retail take the remaining thirty seven.
+
+5
+00:00:24,253 --> 00:00:34,597
+Real figures vary widely by crop. The Reserve Bank found that farmers get about a third of what consumers pay for tomatoes, onions and potatoes, and about seventy percent for milk.
+
+6
+00:00:36,200 --> 00:00:38,394
+Two things decide the trader's share.
+
+7
+00:00:38,844 --> 00:00:47,354
+The first is competition. A farmer in the model can sell to three buyers on average. With only one buyer, the trader's margin can reach thirty eight percent.
+
+8
+00:00:47,804 --> 00:00:59,379
+The second is information. Seven in ten farmers do not know the price in the wholesale market, so they cannot tell a fair offer from a poor one. A field study with potato farmers in West Bengal found the same pattern.
+
+9
+00:01:00,966 --> 00:01:02,185
+We tested both.
+
+10
+00:01:02,635 --> 00:01:07,593
+When eight in ten farmers know the wholesale price, their share rises by only one rupee.
+
+11
+00:01:08,043 --> 00:01:15,392
+Doubling the number of buyers to six raises it by four rupees, and lowers poverty among farm households by almost two points.
+
+12
+00:01:15,842 --> 00:01:19,452
+Information helps most when a farmer has somewhere else to sell.
+
+13
+00:01:21,066 --> 00:01:22,134
+Then there is debt.
+
+14
+00:01:22,584 --> 00:01:32,557
+Six in ten farm households in the model start with a loan, a little more than the half reported by the national survey of 2019. Moneylenders hold about a third of that debt.
+
+15
+00:01:33,007 --> 00:01:38,696
+But because they charge more than twice the interest of banks, they collect more than half of all interest paid.
+
+16
+00:01:40,300 --> 00:01:44,642
+So we moved most borrowing to banks and cooperatives, at their lower rates.
+
+17
+00:01:45,092 --> 00:01:49,643
+Interest paid to moneylenders fell by about three quarters. Poverty barely moved.
+
+18
+00:01:50,093 --> 00:01:58,162
+But the number of farm households that sold their land over fifty years fell from about three hundred and ninety to two hundred and twenty, almost by half.
+
+19
+00:01:58,612 --> 00:02:04,823
+The rule for when a household gives up its land is our own assumption, so treat the size of this effect with care.
+
+20
+00:02:06,433 --> 00:02:12,006
+In this model, the middleman's margin costs farmers income, and the moneylender costs them land.
+
+21
+00:02:12,456 --> 00:02:20,734
+It is still simple. Farmers here cannot search for better buyers, switch crops or learn from past seasons. Each of these can be added and tested.
+
+22
+00:02:22,333 --> 00:02:27,987
+Explore the model on our dashboard, change the numbers, and let us know how it can be improved.
+
